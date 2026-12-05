@@ -1,0 +1,161 @@
+{
+  "users": [
+    {
+      "id": "d42260b3-fbb6-44e6-b834-f677fc79d186",
+      "email": "hospital@demo-patho.com",
+      "password_hash": "123da9262dcc14a5b88637ac3196fbe6:a582d0e2e1e6780e9cd3538421f29410b0b2de6b87f73ec83f7aa68d7c1ad628",
+      "full_name": "Dr. Priya Nair",
+      "role": "hospital",
+      "organization": "City General Hospital",
+      "country": "India",
+      "created_at": "2026-12-05T14:21:56.749Z"
+    },
+    {
+      "id": "ce176b74-d69d-4876-9be7-30babca0d750",
+      "email": "path1@demo-patho.com",
+      "password_hash": "8a95db484e2fff8dfcb793b38532d368:85e4e25716c325f67056b2f3d5f0fe0b60ada6cf85731fbf0df41f271672fff6",
+      "full_name": "Dr. Asha Rao",
+      "role": "pathologist",
+      "organization": "AIIMS Pathology",
+      "country": "India",
+      "created_at": "2026-12-05T14:21:56.809Z"
+    },
+    {
+      "id": "ca33f518-969b-402c-a622-0c5297bb991d",
+      "email": "path2@demo-patho.com",
+      "password_hash": "b05a03c1cc336dac1f44025ad939d58a:bf314e08a3ffba0c5d2f8146439acd2d2393542299260dfcf6f223e6cade8105",
+      "full_name": "Dr. Liam O'Connor",
+      "role": "pathologist",
+      "organization": "St. James's Hospital",
+      "country": "Ireland",
+      "created_at": "2026-12-05T14:21:56.863Z"
+    },
+    {
+      "id": "9a4d17e6-e79d-441e-87c0-48b983d0aa25",
+      "email": "path3@demo-patho.com",
+      "password_hash": "964d338d65eda5bf5b62117d1394610d:bc817dc4cc5f4c38c68cfcb559a185555c3a9cba6fee338078be1e5201c56276",
+      "full_name": "Dr. Mei Tanaka",
+      "role": "pathologist",
+      "organization": "Tokyo Medical Centre",
+      "country": "Japan",
+      "created_at": "2026-12-05T14:21:56.919Z"
+    },
+    {
+      "id": "3f546933-35bd-4b75-a00d-f1184d1ba2ee",
+      "email": "patient@demo-patho.com",
+      "password_hash": "f4252c899ebc29a44ac3ec42f394b42a:c51106608ea0224fcf8dde1e23e034a97ea2b96be1385694c6374f00a91c3923",
+      "full_name": "Rahul Sharma",
+      "role": "patient",
+      "country": "India",
+      "created_at": "2026-12-05T14:21:56.972Z"
+    }
+  ],
+  "cases": [
+    {
+      "id": "b545dc51-bcb3-46b0-aed8-af28ef9404ff",
+      "hospital_id": "d42260b3-fbb6-44e6-b834-f677fc79d186",
+      "title": "Breast core biopsy, 54F, palpable mass",
+      "description": "Left breast, upper outer quadrant. 1.8 cm irregular mass on ultrasound. SYNTHETIC demo slide, not real patient data.",
+      "tissue_type": "Breast",
+      "patient_age": 54,
+      "patient_sex": "female",
+      "status": "open",
+      "created_at": "2026-12-05T14:21:56.976Z"
+    },
+    {
+      "id": "ebbb87c0-dc65-435b-abd0-72b4080451bd",
+      "hospital_id": "d42260b3-fbb6-44e6-b834-f677fc79d186",
+      "title": "Colon polyp, 61M, screening colonoscopy",
+      "description": "Sessile 8 mm polyp, sigmoid colon. SYNTHETIC demo slide, not real patient data.",
+      "tissue_type": "Colon",
+      "patient_age": 61,
+      "patient_sex": "male",
+      "status": "closed",
+      "created_at": "2026-12-05T14:21:56.980Z"
+    },
+    {
+      "id": "14c69c51-5bb5-40f6-91a1-a7f8186e48f3",
+      "hospital_id": "d42260b3-fbb6-44e6-b834-f677fc79d186",
+      "title": "demo",
+      "description": null,
+      "tissue_type": "breast",
+      "patient_age": 50,
+      "patient_sex": "female",
+      "status": "open",
+      "created_at": "2026-12-05T15:39:23.280Z"
+    }
+  ],
+  "images": [
+    {
+      "id": "35e4f92e-f541-4c15-b64f-8257f8973d0f",
+      "case_id": "b545dc51-bcb3-46b0-aed8-af28ef9404ff",
+      "storage_path": "35e4f92e-f541-4c15-b64f-8257f8973d0f.jpg",
+      "file_name": "sample-slide-4800x3600.jpg",
+      "mime": "image/jpeg",
+      "created_at": "2026-12-05T14:21:56.979Z"
+    },
+    {
+      "id": "2272b6e8-b139-4610-975f-526558c6eb8c",
+      "case_id": "ebbb87c0-dc65-435b-abd0-72b4080451bd",
+      "storage_path": "2272b6e8-b139-4610-975f-526558c6eb8c.jpg",
+      "file_name": "sample-slide-4800x3600.jpg",
+      "mime": "image/jpeg",
+      "created_at": "2026-12-05T14:21:56.993Z"
+    },
+    {
+      "id": "370f6946-b5ae-4178-aa81-acb9aea5f38c",
+      "case_id": "14c69c51-5bb5-40f6-91a1-a7f8186e48f3",
+      "storage_path": "370f6946-b5ae-4178-aa81-acb9aea5f38c.jpg",
+      "file_name": "1796484707504.jpeg",
+      "mime": "image/jpeg",
+      "created_at": "2026-12-05T15:39:23.395Z"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "4a9a226d-df9b-4757-bbe9-040ae4011c5e",
+      "case_id": "b545dc51-bcb3-46b0-aed8-af28ef9404ff",
+      "pathologist_id": "ce176b74-d69d-4876-9be7-30babca0d750",
+      "diagnosis": "Malignant",
+      "confidence": 4,
+      "notes": "Crowded, hyperchromatic nuclei with loss of normal gland architecture.",
+      "created_at": "2026-12-05T14:21:56.979Z"
+    },
+    {
+      "id": "adf11183-ed97-4a23-96ac-3dc6eaa93629",
+      "case_id": "b545dc51-bcb3-46b0-aed8-af28ef9404ff",
+      "pathologist_id": "ca33f518-969b-402c-a622-0c5297bb991d",
+      "diagnosis": "Malignant",
+      "confidence": 5,
+      "notes": "Cribriform clusters with nuclear pleomorphism.",
+      "created_at": "2026-12-05T14:21:56.980Z"
+    },
+    {
+      "id": "3d01d5f7-545e-47f2-9933-0044b125e835",
+      "case_id": "ebbb87c0-dc65-435b-abd0-72b4080451bd",
+      "pathologist_id": "ce176b74-d69d-4876-9be7-30babca0d750",
+      "diagnosis": "Atypical",
+      "confidence": 3,
+      "notes": "Borderline dysplasia, focal.",
+      "created_at": "2026-12-05T14:21:56.993Z"
+    },
+    {
+      "id": "662dc877-fc6f-40da-b892-150a22d13e5d",
+      "case_id": "ebbb87c0-dc65-435b-abd0-72b4080451bd",
+      "pathologist_id": "ca33f518-969b-402c-a622-0c5297bb991d",
+      "diagnosis": "Benign",
+      "confidence": 4,
+      "notes": "Architecture preserved overall.",
+      "created_at": "2026-12-05T14:21:56.993Z"
+    },
+    {
+      "id": "2406bc45-43e4-4a7f-9944-4c0d17dae747",
+      "case_id": "ebbb87c0-dc65-435b-abd0-72b4080451bd",
+      "pathologist_id": "9a4d17e6-e79d-441e-87c0-48b983d0aa25",
+      "diagnosis": "Atypical",
+      "confidence": 4,
+      "notes": "Low-grade dysplasia features in the upper third.",
+      "created_at": "2026-12-05T14:21:56.993Z"
+    }
+  ]
+}

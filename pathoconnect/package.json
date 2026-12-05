@@ -1,0 +1,16 @@
+{
+  "name": "pathoconnect",
+  "private": true,
+  "scripts": {
+    "postinstall": "npm --prefix backend install",
+    "dev": "concurrently -k -n backend,frontend -c cyan,green \"npm --prefix backend run dev\" \"serve -l 3000 --no-clipboard frontend\"",
+    "start": "npm run dev",
+    "seed": "npm --prefix backend run seed",
+    "typecheck": "npm --prefix backend run typecheck",
+    "local": "node backend/local/server.mjs"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0",
+    "serve": "^14.2.0"
+  }
+}
