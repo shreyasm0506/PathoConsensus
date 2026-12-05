@@ -1,5 +1,5 @@
 // URL of the PathoConnect Express backend (see its README: npm run dev -> port 5000).
-export const API_BASE = `https://pathoconsensus.onrender.com/api/health`;
+export const API_BASE = `https://pathoconsensus.onrender.com/api`;
 // Prefix for links if the site is served from a sub-folder (e.g. '/pathoconnect'). Normally ''.
 export const BASE_PATH = '';
 // Shows one-click demo logins on the login page (accounts are created by `npm run seed`).
