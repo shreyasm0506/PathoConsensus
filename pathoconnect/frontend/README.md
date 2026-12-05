@@ -1,6 +1,6 @@
-# PathoConnect — Frontend (HTML / CSS / JavaScript)
+# PathoConcensus — Frontend (HTML / CSS / JavaScript)
 
-Multi-page site for the PathoConnect Express + Supabase backend. No build step.
+Multi-page site for the PathoConcensus Express + Supabase backend. No build step.
 
 ## Run (backend first)
 1. Backend: follow its README (Supabase project, run `database/schema.sql`, fill `.env`, `npm install`, `npm run dev` → http://localhost:5000).
@@ -10,7 +10,7 @@ Multi-page site for the PathoConnect Express + Supabase backend. No build step.
 
 3. Open **http://localhost:3000** (use `localhost`, not `127.0.0.1`).
 
-The backend only allows CORS from `FRONTEND_URL` (default `http://localhost:3000`). If you serve the frontend on another port, change `FRONTEND_URL` in the backend `.env` and restart it. The API address is set in `js/config.js` (`API_BASE`).
+The backend only allows CORS from `FRONTEND_URL` (default `http://localhost:3000`). If you serve the frontend on another port, change `FRONTEND_URL` in the backend `.env` and restart it. The API address is set in `js/config.js` (`API_BASE`). The product name shown in the UI is `BRAND` in the same file; page `<title>`s are in each HTML file.
 
 ## Screens → endpoints
 | Screen | Who | Endpoints |
@@ -35,3 +35,6 @@ The token is stored in localStorage (`pc_token`) and sent as `Authorization: Bea
     js/components/  layout (navbar/sidebar/role guard), ui (tables, consensus panel), caseViewer (OpenSeadragon)
     js/pages/       one small script per HTML page
     js/utils/       constants, formatDate, dom
+
+## Look and feel
+Colors live in `css/variables.css` (an H&E-stain palette: hematoxylin blue-violet and eosin pink). Fonts are Newsreader (headings) and IBM Plex Sans (interface), loaded from Google Fonts with system-font fallbacks. All component styles are in `css/global.css`.

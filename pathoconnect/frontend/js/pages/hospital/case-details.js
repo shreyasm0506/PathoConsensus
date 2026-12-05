@@ -15,7 +15,7 @@ mountPage({
     const open = c.status === 'open';
     const manage = open
       ? '<div class="card no-print"><h3>Manage case</h3><div class="row"><input id="more" type="file" accept="image/*" multiple style="width:auto;margin:0"><button class="btn secondary" id="add">Add images</button><button class="btn danger" id="close">Close case &amp; finalize result</button></div><p class="muted small" style="margin:0">Consensus updates live as pathologists submit.</p></div>'
-      : '<div class="info no-print">This case is closed. The result below is final. <button class="btn secondary sm" id="print">🖨 Print / save report as PDF</button></div>';
+      : '<div class="info no-print">This case is closed. The result below is final. <button class="btn secondary sm" id="print">Print or save report as PDF</button></div>';
     return `${caseInfo(c)}${manage}<div class="review"><div class="rv-main no-print">${viewerHtml(c.images)}</div><div class="rv-side"><div id="cons">${consensusHtml(cons, { closed: !open })}</div></div></div>`;
   },
   mount(r) {
